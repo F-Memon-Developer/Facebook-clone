@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="./img/icon.png" />
+    <title>Facebook</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Main Container -->
+    <div class="main">
+      <!-- Navbar -->
+      <nav>
+        <!-- left Actions -->
+        <div class="logo">
+          <button class="f-icon">
+            <i class="fa-brands fa-facebook"></i>
+          </button>
+          <button class="icon-button search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+
+        <!-- Middle Actions -->
+        <div class="tablet-mode">
+          <button class="tablet-icon-button active"><i class="fa-solid fa-house"></i></button>
+
+          <button class="tablet-icon-button"><i class="fa-brands fa-youtube"></i></button>
+
+          <button class="tablet-icon-button"><i class="fa-solid fa-store"></i></button>
+
+          <button class="tablet-icon-button"><i class="fa-regular fa-circle-user"></i></button>
+
+          <button class="tablet-icon-button"><i class="fa-solid fa-gamepad"></i></button>
+        </div>
+
+        <!--  right Actions-->
+        <div class="icons">
+          <!-- grid button -->
+          <button class="icon-button">
+            <i class="fa-solid fa-table-cells"></i>
+          </button>
+          <!-- messenger button -->
+          <button class="icon-button">
+            <i class="fa-solid fa-comment"></i>
+            <!-- Badge -->
+            <div class="badge">1</div>
+          </button>
+          <!-- notification button -->
+          <button class="icon-button">
+            <i class="fa-solid fa-bell"></i>
+            <!-- Badge -->
+            <div class="badge">9</div>
+          </button>
+          <!-- Profile button -->
+          <button class="icon-button">
+            <img src="./img/profile.jpg" alt="" />
+            <!-- Badge -->
+            <div class="chevron">
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Feed/Content -->
+      <main class="feed-container">
+        <!-- Shorts-cuts -->
+        <div class="short-cuts desktop-mode">
+          <!-- Actions -->
+          <div class="desktop-actions">
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              F-Memon
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Meta AI
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Friends
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Professional Dashboard
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Groups
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Feed
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Marketplace
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <button class="desktop-btn">
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              See More
+            </div>
+          </div>
+          <!-- divider -->
+          <div class="divider"></div>
+          <!-- shortcuts -->
+          <div class="desktop-actions">
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Developer F-Memon
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <img src="./img/profile.jpg" alt="" />
+              Earn $1000 a month from web Development with Memon
+            </div>
+            <!-- Link -->
+            <div class="desktop-links">
+              <button class="desktop-btn">
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              See More
+            </div>
+          </div>
+        </div>
+        <!-- Search, Stories, and Feed -->
+        <div class="left-container">
+          <!-- SearchBar and Actions-->
+          <div class="wrapper">
+            <div class="searchbar">
+              <!-- search box -->
+              <div class="user">
+                <!-- Avatar -->
+                <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+
+                <!-- text field -->
+                <input type="text" placeholder="What's on your mind, Memon?" />
+              </div>
+
+              <!-- divider -->
+              <div class="divider"></div>
+
+              <!-- actions -->
+              <div class="actions">
+                <button class="actions-button"><i class="fa-solid fa-video"></i>Live video</button>
+                <button class="actions-button">
+                  <i class="fa-solid fa-images"></i>Photo/Video
+                </button>
+                <button class="actions-button"><i class="fa-brands fa-youtube"></i>Reel</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stories -->
+          <div class="stories">
+            <!-- navigator -->
+            <button class="navigator"><i class="fa-solid fa-chevron-right"></i></button>
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">Tariq Jamil</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">Tariq Jameel</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">Ameen Alam</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">A R Martial Arts</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">PakWheels</div>
+            </div>
+
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">Tariq Jameel</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">Ameen Alam</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">A R Martial Arts</div>
+            </div>
+
+            <!-- card -->
+            <div class="story-card">
+              <!-- Avatar -->
+              <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+              <!-- profile name -->
+              <div class="profile-name">PakWheels</div>
+            </div>
+          </div>
+          <!-- Feed -->
+          <div class="feed">
+            <!-- feed Items -->
+            <div class="feed-item">
+              <!-- header -->
+              <div class="feed-header">
+                <!-- profile -->
+                <div class="profile">
+                  <!-- Avatar -->
+                  <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+                  <!-- text content -->
+                  <div class="text-content">
+                    <div class="name">Ahmed Raza</div>
+                    <div class="post-time">4h . <i class="fa-solid fa-earth-asia"></i></div>
+                  </div>
+                </div>
+
+                <!-- actions -->
+                <div class="actions-feed">
+                  <button><i class="fa-solid fa-ellipsis"></i></button>
+                  <button><i class="fa-solid fa-xmark"></i></button>
+                </div>
+              </div>
+              <!-- content -->
+              <div class="feed-content">
+                <!-- text container -->
+                <div class="post-text">😊</div>
+                <!-- img container -->
+                <div class="feed-img">
+                  <img src="./img/story-05.jpg" alt="Japanese Hut" />
+                </div>
+              </div>
+              <!-- footer -->
+              <div class="footer">
+                <!-- reactions -->
+                <div class="reactions">😆 1</div>
+
+                <!-- divider -->
+                <div class="divider"></div>
+
+                <!-- actions -->
+                <div class="actions-on-post">
+                  <button class="action-button"><i class="fa-regular fa-thumbs-up"></i>Like</button>
+
+                  <button class="action-button">
+                    <i class="fa-regular fa-comment"></i> Comment
+                  </button>
+                  <button class="action-button"><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+              </div>
+            </div>
+            <div class="feed-item">
+              <!-- header -->
+              <div class="feed-header">
+                <!-- profile -->
+                <div class="profile">
+                  <!-- Avatar -->
+                  <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+                  <!-- text content -->
+                  <div class="text-content">
+                    <div class="name">Ahmed Raza</div>
+                    <div class="post-time">4h . <i class="fa-solid fa-earth-asia"></i></div>
+                  </div>
+                </div>
+
+                <!-- actions -->
+                <div class="actions-feed">
+                  <button><i class="fa-solid fa-ellipsis"></i></button>
+                  <button><i class="fa-solid fa-xmark"></i></button>
+                </div>
+              </div>
+              <!-- content -->
+              <div class="feed-content">
+                <!-- text container -->
+                <div class="post-text">😊</div>
+                <!-- img container -->
+                <div class="feed-img">
+                  <img src="./img/story-03.jpg" alt="Japanese Hut" />
+                </div>
+              </div>
+              <!-- footer -->
+              <div class="footer">
+                <!-- reactions -->
+                <div class="reactions">😆 1</div>
+
+                <!-- divider -->
+                <div class="divider"></div>
+
+                <!-- actions -->
+                <div class="actions-on-post">
+                  <button class="action-button"><i class="fa-regular fa-thumbs-up"></i>Like</button>
+
+                  <button class="action-button">
+                    <i class="fa-regular fa-comment"></i> Comment
+                  </button>
+                  <button class="action-button"><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+              </div>
+            </div>
+            <div class="feed-item">
+              <!-- header -->
+              <div class="feed-header">
+                <!-- profile -->
+                <div class="profile">
+                  <!-- Avatar -->
+                  <button class="icon-button"><img src="./img/profile.jpg" alt="" /></button>
+                  <!-- text content -->
+                  <div class="text-content">
+                    <div class="name">Ahmed Raza</div>
+                    <div class="post-time">4h . <i class="fa-solid fa-earth-asia"></i></div>
+                  </div>
+                </div>
+
+                <!-- actions -->
+                <div class="actions-feed">
+                  <button><i class="fa-solid fa-ellipsis"></i></button>
+                  <button><i class="fa-solid fa-xmark"></i></button>
+                </div>
+              </div>
+              <!-- content -->
+              <div class="feed-content">
+                <!-- text container -->
+                <div class="post-text">😊</div>
+                <!-- img container -->
+                <div class="feed-img">
+                  <img src="./img/story-02.jpg" alt="Japanese Hut" />
+                </div>
+              </div>
+              <!-- footer -->
+              <div class="footer">
+                <!-- reactions -->
+                <div class="reactions">😆 1</div>
+
+                <!-- divider -->
+                <div class="divider"></div>
+
+                <!-- actions -->
+                <div class="actions-on-post">
+                  <button class="action-button"><i class="fa-regular fa-thumbs-up"></i>Like</button>
+
+                  <button class="action-button">
+                    <i class="fa-regular fa-comment"></i> Comment
+                  </button>
+                  <button class="action-button"><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Friend Requests, Birthdays, Contacts -->
+        <div class="right-container tablet-mode">
+          <!-- Friend Requests -->
+          <div class="friend-requests">
+            <div class="request">Friend Requests <span>See all</span></div>
+
+            <div class="request-detail">
+              <div class="profile-img">
+                <button class="icon-button">
+                  <img src="./img/profile.jpg" alt="" />
+                </button>
+              </div>
+              <div class="user-profile">
+                <div class="user-name">Jawad Boosting <span>3d</span></div>
+                <div class="mutual-friend">
+                  <img src="./img/profile.jpg" alt="" />
+                  <span>2 mutual friends</span>
+                </div>
+                <div class="buttons">
+                  <button class="confirm">Confirm</button>
+                  <button class="delete">Delete</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- divider -->
+          <div class="division"></div>
+          <!-- birthdays -->
+          <div class="birthdays">
+            <div class="birthday">Birthdays</div>
+            <div class="birthday-detail">
+              <div>
+                <button class="icon-button gift">
+                  <i class="fa-solid fa-gift"></i>
+                </button>
+              </div>
+              <div class=".detail">
+                <strong>Syed Talah Jillani</strong> and <strong>5 others</strong> have Birthdays
+                today.
+              </div>
+            </div>
+          </div>
+          <!-- divider -->
+          <div class="division"></div>
+          <!-- Contacts -->
+          <div class="contacts">
+            <div class="contact">
+              Contacts
+              <div class="contact-icons">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-solid fa-ellipsis"></i>
+              </div>
+            </div>
+            <button class="contact-btn">See All 17 <i class="fa-solid fa-chevron-down"></i></button>
+          </div>
+        </div>
+
+        <!--Floatin Action Button  -->
+        <div class="floating-btn"><i class="fa-pen-to-square"></i></div>
+      </main>
+    </div>
+  </body>
+</html>
